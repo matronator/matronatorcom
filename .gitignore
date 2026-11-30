@@ -13,4 +13,9 @@ pnpm-lock.yaml
 backup/
 /vendor/
 Icon
+dist
+/dist
 dist/
+/dist/
+dist/*.jpg
+/dist/*.jpg
