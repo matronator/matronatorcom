@@ -28,6 +28,9 @@ projects:
   artDesign:
     followMe: 'Sledujte mě na:'
   code:
+    dohodnuto:
+      title: Dohodnuto.com
+      body: Jednoduchý nástroj pro freelancery a menší firmy, který pomáhá evidovat a schvalovat změny v projektech.
     pikolang:
       title: PIKOlang
       body: Jednoduchý esoterický 2D programovací jazyk. <a href="https://github.com/matronator/piko" target="_blank" title="Interpreter">Interpreter zde.</a>

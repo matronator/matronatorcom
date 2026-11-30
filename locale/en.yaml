@@ -28,6 +28,9 @@ projects:
   artDesign:
     followMe: 'Follow me on:'
   code:
+    dohodnuto:
+      title: Dohodnuto.com
+      body: Dohodnuto is a simple tool for freelancers and small businesses to record and approve project changes.
     pikolang:
       title: PIKOlang
       body: A 2D parallel esoteric programming language. <a href="https://github.com/matronator/piko" target="_blank" title="Interpreter">Interpreter here.</a>

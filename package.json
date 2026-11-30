@@ -41,5 +41,8 @@
     "parcel": "^2.10.3",
     "posthtml-beautify": "^0.7.0",
     "posthtml-include": "^1.7.4"
+  },
+  "dependencies": {
+    "posthtml": "^0.16.7"
   }
 }
